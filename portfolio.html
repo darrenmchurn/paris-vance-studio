@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Paris Vance Studio</title>
+  <meta name="description" content="Browse selected interior design and architecture projects by Paris Vance Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────────────────── -->
+  <nav class="site-nav scrolled" id="site-nav">
+    <a href="index.html" class="nav-logo">Paris Vance Studio</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Page Hero ─────────────────────────────────────────────────────── -->
+  <header class="page-hero section">
+    <div class="container">
+      <div class="accent-bar"><span class="bar-pink"></span><span class="bar-green"></span><span class="bar-cream"></span></div>
+      <p class="label" style="margin-bottom: 1rem;">Our Work</p>
+      <h1>Portfolio</h1>
+      <p>A selection of residential, commercial, and hospitality projects — each one a collaboration between client vision and design craft.</p>
+    </div>
+  </header>
+
+  <!-- ── Portfolio Grid ────────────────────────────────────────────────── -->
+  <section class="section" style="padding-top: 3rem; background: var(--bg-3);">
+    <div class="container">
+
+      <div class="portfolio-filter" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <div class="portfolio-item" data-category="residential"
+             data-title="The Alderton Residence" data-sub="Residential · New York, NY"
+             data-img="https://picsum.photos/seed/parlour/800/1000">
+          <img src="https://picsum.photos/seed/parlour/800/1000" alt="The Alderton Residence" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>The Alderton Residence</h4>
+            <small>Residential · New York, NY</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="commercial"
+             data-title="The Grove Office" data-sub="Commercial · Brooklyn, NY"
+             data-img="https://picsum.photos/seed/officelight/800/600">
+          <img src="https://picsum.photos/seed/officelight/800/600" alt="The Grove Office" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>The Grove Office</h4>
+            <small>Commercial · Brooklyn, NY</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="residential"
+             data-title="Mirabel Penthouse" data-sub="Residential · Miami, FL"
+             data-img="https://picsum.photos/seed/sunroom/800/1100">
+          <img src="https://picsum.photos/seed/sunroom/800/1100" alt="Mirabel Penthouse" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>Mirabel Penthouse</h4>
+            <small>Residential · Miami, FL</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="hospitality"
+             data-title="Château Lumière" data-sub="Hospitality · Paris, France"
+             data-img="https://picsum.photos/seed/chateau/800/900">
+          <img src="https://picsum.photos/seed/chateau/800/900" alt="Château Lumière" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>Château Lumière</h4>
+            <small>Hospitality · Paris, France</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="residential"
+             data-title="The Wren House" data-sub="Residential · Los Angeles, CA"
+             data-img="https://picsum.photos/seed/californiaroom/800/700">
+          <img src="https://picsum.photos/seed/californiaroom/800/700" alt="The Wren House" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>The Wren House</h4>
+            <small>Residential · Los Angeles, CA</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="commercial"
+             data-title="Studio Noir Boutique" data-sub="Commercial · SoHo, NY"
+             data-img="https://picsum.photos/seed/boutique/800/1050">
+          <img src="https://picsum.photos/seed/boutique/800/1050" alt="Studio Noir Boutique" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>Studio Noir Boutique</h4>
+            <small>Commercial · SoHo, NY</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="hospitality"
+             data-title="The Oleander Hotel" data-sub="Hospitality · Charleston, SC"
+             data-img="https://picsum.photos/seed/hotellobby/800/800">
+          <img src="https://picsum.photos/seed/hotellobby/800/800" alt="The Oleander Hotel" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>The Oleander Hotel</h4>
+            <small>Hospitality · Charleston, SC</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="residential"
+             data-title="Ashford Townhouse" data-sub="Residential · London, UK"
+             data-img="https://picsum.photos/seed/townhouse/800/950">
+          <img src="https://picsum.photos/seed/townhouse/800/950" alt="Ashford Townhouse" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>Ashford Townhouse</h4>
+            <small>Residential · London, UK</small>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="commercial"
+             data-title="Vesper Members Club" data-sub="Commercial · Manhattan, NY"
+             data-img="https://picsum.photos/seed/membersclub/800/650">
+          <img src="https://picsum.photos/seed/membersclub/800/650" alt="Vesper Members Club" loading="lazy" />
+          <div class="portfolio-item-overlay">
+            <h4>Vesper Members Club</h4>
+            <small>Commercial · Manhattan, NY</small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Lightbox ───────────────────────────────────────────────────────── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption">
+      <h4 id="lightbox-title"></h4>
+      <small id="lightbox-sub"></small>
+    </div>
+  </div>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Paris Vance Studio</span>
+      <p class="footer-copy">&copy; 2026 Paris Vance Studio. All rights reserved.</p>
+      <nav class="footer-socials" aria-label="Social links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Houzz</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Paris Vance Studio</title>
+  <meta name="description" content="Start a project with Paris Vance Studio. Get in touch to schedule a complimentary discovery call." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────────────────── -->
+  <nav class="site-nav scrolled" id="site-nav">
+    <a href="index.html" class="nav-logo">Paris Vance Studio</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="nav-cta active">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Page Hero ─────────────────────────────────────────────────────── -->
+  <header class="page-hero section">
+    <div class="container">
+      <div class="accent-bar"><span class="bar-pink"></span><span class="bar-green"></span><span class="bar-cream"></span></div>
+      <p class="label" style="margin-bottom: 1rem;">Let's Connect</p>
+      <h1>Contact</h1>
+      <p>Tell us about your project. We respond to all inquiries within 48 hours and offer a complimentary discovery call to get started.</p>
+    </div>
+  </header>
+
+  <!-- ── Contact Layout ────────────────────────────────────────────────── -->
+  <section class="section" style="padding-top: 3rem; background: var(--bg-3);">
+    <div class="container contact-layout">
+
+      <!-- Info -->
+      <div class="contact-info">
+        <p class="label" style="margin-bottom: 2rem;">Studio Info</p>
+        <h2>Start a<br><em>conversation.</em></h2>
+
+        <dl style="margin-top: 2.5rem;">
+          <div class="contact-detail">
+            <dt>Location</dt>
+            <dd>New York, NY<br>Available for projects worldwide</dd>
+          </div>
+          <div class="contact-detail">
+            <dt>Email</dt>
+            <dd>hello@parisvancestudio.com</dd>
+          </div>
+          <div class="contact-detail">
+            <dt>Phone</dt>
+            <dd>+1 (212) 000-0000</dd>
+          </div>
+          <div class="contact-detail">
+            <dt>Studio Hours</dt>
+            <dd>Monday – Friday<br>9:00 am – 6:00 pm EST</dd>
+          </div>
+        </dl>
+
+        <nav class="contact-socials" aria-label="Social media links">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">Houzz</a>
+          <a href="#">LinkedIn</a>
+        </nav>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form">
+        <p class="label" style="margin-bottom: 2rem;">Project Inquiry</p>
+        <form action="#" method="POST" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" name="first_name" placeholder="Jane" autocomplete="given-name" required />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" name="last_name" placeholder="Smith" autocomplete="family-name" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="project-type">Project Type</label>
+            <select id="project-type" name="project_type" required>
+              <option value="" disabled selected>Select a service</option>
+              <option value="full-service">Full-Service Design</option>
+              <option value="edesign">E-Design</option>
+              <option value="space-planning">Space Planning</option>
+              <option value="staging">Staging</option>
+              <option value="other">Other / Not Sure Yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Approximate Budget</label>
+            <select id="budget" name="budget">
+              <option value="" disabled selected>Select a range</option>
+              <option value="under-5k">Under $5,000</option>
+              <option value="5k-15k">$5,000 – $15,000</option>
+              <option value="15k-50k">$15,000 – $50,000</option>
+              <option value="50k-100k">$50,000 – $100,000</option>
+              <option value="100k+">$100,000+</option>
+              <option value="tbd">Not Sure Yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project</label>
+            <textarea id="message" name="message" placeholder="Describe your space, timeline, and what you're hoping to achieve..." required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Paris Vance Studio</span>
+      <p class="footer-copy">&copy; 2026 Paris Vance Studio. All rights reserved.</p>
+      <nav class="footer-socials" aria-label="Social links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Houzz</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paris Vance Studio — Interior Design &amp; Architecture</title>
+  <meta name="description" content="Paris Vance Studio — a full-service interior design and architecture firm creating spaces of enduring beauty." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-logo">Paris Vance Studio</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Hero — split layout ───────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-text-col">
+      <div class="accent-bar"><span class="bar-pink"></span><span class="bar-green"></span><span class="bar-cream"></span></div>
+      <p class="label hero-eyebrow">Interior Design &amp; Architecture</p>
+      <h1>Spaces<br><em>worth<br>living in.</em></h1>
+      <p class="hero-sub">We design environments that feel as beautiful as they function — tailored to the lives lived within them.</p>
+      <div class="hero-actions">
+        <a href="portfolio.html" class="btn btn-primary">View Our Work</a>
+        <a href="contact.html" class="btn btn-outline">Start a Project</a>
+      </div>
+    </div>
+    <div class="hero-img-col">
+      <img src="https://picsum.photos/seed/livingroom/900/1200" alt="Elegant light-filled interior by Paris Vance Studio" />
+      <div class="hero-img-badge">
+        <strong>The Alderton Residence</strong>
+        <span>Full-Service Design · 2024</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Intro ─────────────────────────────────────────────────────────── -->
+  <section class="section" style="background: var(--bg-3);">
+    <div class="container intro-section">
+      <div>
+        <p class="label" style="margin-bottom: 1.5rem;">The Studio</p>
+        <h2>Design with<br><em>intention.</em></h2>
+      </div>
+      <div>
+        <p>Paris Vance Studio is a full-service interior design and architecture firm rooted in the belief that a well-designed space changes how you feel — and how you live. We work with clients across residential and commercial projects, translating personal narratives into spaces of enduring beauty.</p>
+        <br />
+        <p>From initial concept to final install, we bring an editorial eye and a deeply personal approach to every project we take on.</p>
+        <br />
+        <a href="about.html" class="btn btn-outline" style="margin-top: 0.5rem;">Meet Paris Vance</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Color band ────────────────────────────────────────────────────── -->
+  <div class="color-band">
+    <div class="color-band-cell pink-cell">
+      <p class="label" style="margin-bottom: 1rem;">Residential</p>
+      <h3>Homes designed<br>around you.</h3>
+      <p>Every residence is a deeply personal collaboration — we listen first, then design.</p>
+      <a href="services.html" class="btn btn-outline" style="margin-top: 1.5rem; border-color: var(--pink-dk); color: var(--pink-dk);">Our Services</a>
+    </div>
+    <div class="color-band-cell green-cell">
+      <p class="label" style="margin-bottom: 1rem; color: var(--green-dk);">Architecture</p>
+      <h3>Structure meets<br>atmosphere.</h3>
+      <p>Interior architecture that reshapes how space flows, feels, and functions.</p>
+      <a href="portfolio.html" class="btn btn-outline" style="margin-top: 1.5rem; border-color: var(--green-dk); color: var(--green-dk);">View Projects</a>
+    </div>
+  </div>
+
+  <!-- ── Featured Work ─────────────────────────────────────────────────── -->
+  <section class="section featured-section">
+    <div class="container">
+      <p class="label" style="margin-bottom: 1rem;">Selected Work</p>
+      <h2>Recent Projects</h2>
+      <div class="featured-grid" style="margin-top: 3rem;">
+
+        <a href="portfolio.html" class="featured-item">
+          <img src="https://picsum.photos/seed/bedroom1/800/1100" alt="The Alderton Residence" loading="lazy" />
+          <div class="featured-overlay">
+            <span>The Alderton Residence</span>
+            <small>Full-Service Design</small>
+          </div>
+        </a>
+
+        <a href="portfolio.html" class="featured-item">
+          <img src="https://picsum.photos/seed/diningroom/600/800" alt="Mirabel Penthouse" loading="lazy" />
+          <div class="featured-overlay">
+            <span>Mirabel Penthouse</span>
+            <small>Luxury Residential</small>
+          </div>
+        </a>
+
+        <a href="portfolio.html" class="featured-item">
+          <img src="https://picsum.photos/seed/hallway1/600/800" alt="The Grove Office" loading="lazy" />
+          <div class="featured-overlay">
+            <span>The Grove Office</span>
+            <small>Commercial</small>
+          </div>
+        </a>
+
+      </div>
+      <div class="featured-cta">
+        <a href="portfolio.html" class="btn btn-outline">View All Projects &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Paris Vance Studio</span>
+      <p class="footer-copy">&copy; 2026 Paris Vance Studio. All rights reserved.</p>
+      <nav class="footer-socials" aria-label="Social links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Houzz</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
